@@ -38,6 +38,13 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Trackademic to use the camera to scan attendance QR codes."
+        }
       ]
     ],
     "experiments": {
